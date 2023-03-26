@@ -2,6 +2,6 @@
 
 # Roadmap
 
-- [ ] Support for other operating systems (e.g., Windows)
+- [ ] Support for other operating systems (e.g., MacOS)
 - [ ] Implement tests
 - [x] Create a build pipeline
